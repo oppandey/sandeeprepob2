@@ -9,5 +9,6 @@ jobs:
         env:
           LABEL: ${{ vars.RELEASE_LABEL }}
           SECRET: ${{ secrets.LAB_TOKEN }}
-        run: echo "Release label is $LABEL"
-        run: echo "Secret token is $SECRET"
+        run: 
+        echo "Release label is $LABEL"
+        echo "Secret token is $SECRET"
